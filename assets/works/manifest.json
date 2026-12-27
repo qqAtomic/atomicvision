@@ -1,0 +1,596 @@
+{
+  "16-songs": {
+    "w": 866,
+    "h": 1000,
+    "fullW": 1385,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 71,
+    "fullKb": 275
+  },
+  "addicted": {
+    "w": 1000,
+    "h": 1000,
+    "fullW": 1600,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 162,
+    "fullKb": 563
+  },
+  "atomic-vision": {
+    "w": 719,
+    "h": 1000,
+    "fullW": 1150,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 73,
+    "fullKb": 195
+  },
+  "away-from-it": {
+    "w": 1000,
+    "h": 813,
+    "fullW": 1600,
+    "fullH": 1300,
+    "year": 2026,
+    "kb": 62,
+    "fullKb": 138
+  },
+  "back-home": {
+    "w": 1000,
+    "h": 975,
+    "fullW": 1600,
+    "fullH": 1560,
+    "year": 2026,
+    "kb": 201,
+    "fullKb": 648
+  },
+  "censored": {
+    "w": 1000,
+    "h": 980,
+    "fullW": 1600,
+    "fullH": 1568,
+    "year": 2026,
+    "kb": 341,
+    "fullKb": 1091
+  },
+  "growing-pains": {
+    "w": 898,
+    "h": 1000,
+    "fullW": 1437,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 48,
+    "fullKb": 85
+  },
+  "juice-wrld": {
+    "w": 943,
+    "h": 1000,
+    "fullW": 1509,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 417,
+    "fullKb": 1146
+  },
+  "missing": {
+    "w": 743,
+    "h": 1000,
+    "fullW": 1188,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 58,
+    "fullKb": 135
+  },
+  "morfi-morfi": {
+    "w": 1000,
+    "h": 995,
+    "fullW": 1600,
+    "fullH": 1592,
+    "year": 2026,
+    "kb": 177,
+    "fullKb": 466
+  },
+  "physical-touch": {
+    "w": 759,
+    "h": 1000,
+    "fullW": 1215,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 45,
+    "fullKb": 88
+  },
+  "pink-lyfe": {
+    "w": 845,
+    "h": 1000,
+    "fullW": 1352,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 45,
+    "fullKb": 102
+  },
+  "something-missing": {
+    "w": 799,
+    "h": 1000,
+    "fullW": 1279,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 140,
+    "fullKb": 422
+  },
+  "sad-n-saint": {
+    "w": 721,
+    "h": 1000,
+    "fullW": 1153,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 62,
+    "fullKb": 163
+  },
+  "stay-geeky": {
+    "w": 992,
+    "h": 1000,
+    "fullW": 1588,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 106,
+    "fullKb": 268
+  },
+  "to-pimp-a-butterfly": {
+    "w": 798,
+    "h": 1000,
+    "fullW": 1277,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 45,
+    "fullKb": 99
+  },
+  "vision": {
+    "w": 769,
+    "h": 1000,
+    "fullW": 1230,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 204,
+    "fullKb": 671
+  },
+  "yeat-dead": {
+    "w": 882,
+    "h": 1000,
+    "fullW": 1412,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 265,
+    "fullKb": 802
+  },
+  "3x3": {
+    "w": 1000,
+    "h": 750,
+    "fullW": 1600,
+    "fullH": 1200,
+    "year": 2025,
+    "kb": 240,
+    "fullKb": 610
+  },
+  "6093": {
+    "w": 828,
+    "h": 828,
+    "fullW": 828,
+    "fullH": 828,
+    "year": 2026,
+    "kb": 112,
+    "fullKb": 135
+  },
+  "first-blood": {
+    "w": 1000,
+    "h": 819,
+    "fullW": 1172,
+    "fullH": 960,
+    "year": 2025,
+    "kb": 261,
+    "fullKb": 443
+  },
+  "gleesh-place": {
+    "w": 1000,
+    "h": 709,
+    "fullW": 1134,
+    "fullH": 804,
+    "year": 2026,
+    "kb": 144,
+    "fullKb": 241
+  },
+  "low-hearts": {
+    "w": 750,
+    "h": 1000,
+    "fullW": 1200,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 71,
+    "fullKb": 271
+  },
+  "luh-geek": {
+    "w": 899,
+    "h": 1000,
+    "fullW": 1151,
+    "fullH": 1280,
+    "year": 2025,
+    "kb": 284,
+    "fullKb": 603
+  },
+  "minecraft-portal": {
+    "w": 750,
+    "h": 1000,
+    "fullW": 960,
+    "fullH": 1280,
+    "year": 2025,
+    "kb": 106,
+    "fullKb": 304
+  },
+  "money-morfi": {
+    "w": 764,
+    "h": 1000,
+    "fullW": 892,
+    "fullH": 1167,
+    "year": 2026,
+    "kb": 235,
+    "fullKb": 347
+  },
+  "morfi-morfi-manifesto": {
+    "w": 1000,
+    "h": 750,
+    "fullW": 1600,
+    "fullH": 1200,
+    "year": 2026,
+    "kb": 121,
+    "fullKb": 265
+  },
+  "paranoid": {
+    "w": 1000,
+    "h": 723,
+    "fullW": 1229,
+    "fullH": 888,
+    "year": 2025,
+    "kb": 224,
+    "fullKb": 432
+  },
+  "stylelyfe-negative": {
+    "w": 733,
+    "h": 1000,
+    "fullW": 1173,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 68,
+    "fullKb": 181
+  },
+  "vampheats": {
+    "w": 1000,
+    "h": 750,
+    "fullW": 1280,
+    "fullH": 960,
+    "year": 2025,
+    "kb": 200,
+    "fullKb": 443
+  },
+  "xray": {
+    "w": 904,
+    "h": 1000,
+    "fullW": 1192,
+    "fullH": 1319,
+    "year": 2026,
+    "kb": 78,
+    "fullKb": 143
+  },
+  "2y2k-atomic-vision": {
+    "w": 1000,
+    "h": 573,
+    "fullW": 1600,
+    "fullH": 916,
+    "year": 2026,
+    "kb": 48,
+    "fullKb": 230
+  },
+  "blast-atomic": {
+    "w": 1000,
+    "h": 522,
+    "fullW": 1600,
+    "fullH": 836,
+    "year": 2025,
+    "kb": 123,
+    "fullKb": 407
+  },
+  "chrome-atomic": {
+    "w": 1000,
+    "h": 646,
+    "fullW": 1600,
+    "fullH": 1033,
+    "year": 2025,
+    "kb": 140,
+    "fullKb": 510
+  },
+  "fire-atomic": {
+    "w": 1000,
+    "h": 1000,
+    "fullW": 1600,
+    "fullH": 1600,
+    "year": 2025,
+    "kb": 293,
+    "fullKb": 1021
+  },
+  "glass-atomic": {
+    "w": 1000,
+    "h": 605,
+    "fullW": 1600,
+    "fullH": 968,
+    "year": 2025,
+    "kb": 30,
+    "fullKb": 90
+  },
+  "internet-atomic": {
+    "w": 1000,
+    "h": 643,
+    "fullW": 1600,
+    "fullH": 1029,
+    "year": 2026,
+    "kb": 23,
+    "fullKb": 54
+  },
+  "joke-atomic": {
+    "w": 1000,
+    "h": 643,
+    "fullW": 1600,
+    "fullH": 1029,
+    "year": 2026,
+    "kb": 57,
+    "fullKb": 267
+  },
+  "joke-lineup": {
+    "w": 803,
+    "h": 1000,
+    "fullW": 1284,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 162,
+    "fullKb": 569
+  },
+  "luff-n-sip-records": {
+    "w": 800,
+    "h": 1000,
+    "fullW": 1024,
+    "fullH": 1280,
+    "year": 2026,
+    "kb": 48,
+    "fullKb": 65
+  },
+  "rock-ur-atomicy": {
+    "w": 1000,
+    "h": 1000,
+    "fullW": 1600,
+    "fullH": 1600,
+    "year": 2025,
+    "kb": 416,
+    "fullKb": 1221
+  },
+  "stars-atomic": {
+    "w": 1000,
+    "h": 643,
+    "fullW": 1600,
+    "fullH": 1029,
+    "year": 2025,
+    "kb": 120,
+    "fullKb": 490
+  },
+  "y2k-atomic": {
+    "w": 640,
+    "h": 640,
+    "fullW": 640,
+    "fullH": 640,
+    "year": 2025,
+    "kb": 10,
+    "fullKb": 11
+  },
+  "always-alive": {
+    "w": 1000,
+    "h": 1000,
+    "fullW": 1600,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 241,
+    "fullKb": 804
+  },
+  "atomic-vision-experiment": {
+    "w": 785,
+    "h": 1000,
+    "fullW": 1256,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 80,
+    "fullKb": 183
+  },
+  "idk": {
+    "w": 1000,
+    "h": 1000,
+    "fullW": 1600,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 444,
+    "fullKb": 1194
+  },
+  "interlude": {
+    "w": 1000,
+    "h": 884,
+    "fullW": 1600,
+    "fullH": 1415,
+    "year": 2026,
+    "kb": 332,
+    "fullKb": 1049
+  },
+  "lyfe-party": {
+    "w": 1000,
+    "h": 850,
+    "fullW": 1600,
+    "fullH": 1360,
+    "year": 2026,
+    "kb": 186,
+    "fullKb": 452
+  },
+  "morfi-experiment": {
+    "w": 902,
+    "h": 1000,
+    "fullW": 1443,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 174,
+    "fullKb": 384
+  },
+  "sad-n-saint-experiment": {
+    "w": 851,
+    "h": 1000,
+    "fullW": 1362,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 88,
+    "fullKb": 191
+  },
+  "stylelyfe-blue": {
+    "w": 872,
+    "h": 1000,
+    "fullW": 1396,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 280,
+    "fullKb": 817
+  },
+  "ultimate-pain": {
+    "w": 1000,
+    "h": 789,
+    "fullW": 1600,
+    "fullH": 1263,
+    "year": 2026,
+    "kb": 94,
+    "fullKb": 264
+  },
+  "x2": {
+    "w": 1000,
+    "h": 1000,
+    "fullW": 1600,
+    "fullH": 1600,
+    "year": 2026,
+    "kb": 488,
+    "fullKb": 1432
+  },
+  "lettering-thorn": {
+    "w": 760,
+    "h": 489,
+    "fullW": 1600,
+    "fullH": 1029,
+    "year": 2025,
+    "kb": 46,
+    "fullKb": 406
+  },
+  "lettering-steel": {
+    "w": 760,
+    "h": 489,
+    "fullW": 1600,
+    "fullH": 1029,
+    "year": 2025,
+    "kb": 95,
+    "fullKb": 623
+  },
+  "lettering-cobalt": {
+    "w": 760,
+    "h": 489,
+    "fullW": 1600,
+    "fullH": 1029,
+    "year": 2025,
+    "kb": 63,
+    "fullKb": 505
+  },
+  "lettering-acid": {
+    "w": 760,
+    "h": 489,
+    "fullW": 1600,
+    "fullH": 1029,
+    "year": 2025,
+    "kb": 73,
+    "fullKb": 531
+  },
+  "lettering-violet": {
+    "w": 760,
+    "h": 472,
+    "fullW": 1600,
+    "fullH": 993,
+    "year": 2025,
+    "kb": 91,
+    "fullKb": 617
+  },
+  "lettering-mint": {
+    "w": 760,
+    "h": 421,
+    "fullW": 1600,
+    "fullH": 887,
+    "year": 2025,
+    "kb": 59,
+    "fullKb": 473
+  },
+  "lettering-drip": {
+    "w": 760,
+    "h": 489,
+    "fullW": 1600,
+    "fullH": 1029,
+    "year": 2025,
+    "kb": 111,
+    "fullKb": 686
+  },
+  "lettering-duo": {
+    "w": 760,
+    "h": 489,
+    "fullW": 1600,
+    "fullH": 1029,
+    "year": 2025,
+    "kb": 42,
+    "fullKb": 370
+  },
+  "lettering-deluxe": {
+    "w": 760,
+    "h": 464,
+    "fullW": 1600,
+    "fullH": 977,
+    "year": 2025,
+    "kb": 35,
+    "fullKb": 320
+  },
+  "lettering-glitch": {
+    "w": 760,
+    "h": 489,
+    "fullW": 1600,
+    "fullH": 1029,
+    "year": 2025,
+    "kb": 68,
+    "fullKb": 489
+  },
+  "denim": {
+    "w": 1100,
+    "h": 987,
+    "fullW": 1500,
+    "fullH": 1346,
+    "year": 2026,
+    "kb": 110,
+    "fullKb": 238
+  },
+  "denim-morfi": {
+    "w": 1100,
+    "h": 987,
+    "fullW": 1500,
+    "fullH": 1346,
+    "year": 2026,
+    "kb": 122,
+    "fullKb": 271
+  },
+  "denim-vintage": {
+    "w": 1100,
+    "h": 987,
+    "fullW": 1500,
+    "fullH": 1346,
+    "year": 2026,
+    "kb": 98,
+    "fullKb": 230
+  }
+}
