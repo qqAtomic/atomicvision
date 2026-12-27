@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="ru" class="no-js" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atomic Vision — графический дизайнер · леттеринг, постеры, обложки</title>
+  <meta name="description" content="Портфолио Atomic Vision: постеры, кастомный леттеринг, обложки и визуальные эксперименты. Графический дизайнер из Украины, открытый к работе.">
+  <meta name="theme-color" id="themeColor" content="#F2F0EA">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" id="ogTitle" content="Atomic Vision — графический дизайнер">
+  <meta property="og:description" id="ogDescription" content="Портфолио Atomic Vision: постеры, кастомный леттеринг, обложки и визуальные эксперименты. Графический дизайнер из Украины, открытый к работе.">
+  <meta property="og:image" content="assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="fonts/unbounded-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/manrope-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.replace('no-js', 'js');
+      try {
+        var savedTheme = localStorage.getItem('av-theme');
+        if (savedTheme === 'dark' || savedTheme === 'light') root.setAttribute('data-theme', savedTheme);
+      } catch (e) { /* localStorage может быть недоступен */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar" id="scrollProgress"></span></div>
+
+  <a class="skip-link" href="#works" data-i18n="a11y.skip">Перейти к работам</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a class="brand" id="brand" href="#top" aria-label="Atomic Vision — в начало страницы" data-i18n-aria="a11y.logo">
+        <span class="brand__flip" aria-hidden="true">
+          <span class="brand__coin">
+            <img class="brand__mark brand__mark--back" src="assets/logo-heart.png" width="34" height="31" alt="">
+            <img class="brand__mark brand__mark--mid" src="assets/logo-heart.png" width="34" height="31" alt="">
+            <img class="brand__mark brand__mark--front" src="assets/logo-heart.png" width="34" height="31" alt="">
+          </span>
+        </span>
+        <span class="brand__name">ATOMIC VISION</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация" data-i18n-aria="a11y.nav">
+        <a href="#works" data-i18n="nav.works">Работы</a>
+        <a href="#lettering" data-i18n="nav.lettering">Леттеринг</a>
+        <a href="#about" data-i18n="nav.about">Обо мне</a>
+        <a href="#contact" data-i18n="nav.contact">Контакты</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <div class="lang" role="group" aria-label="Изменить язык" data-i18n-aria="a11y.lang">
+          <button type="button" class="lang__btn is-active" data-lang="ru" aria-pressed="true">RU</button>
+          <span class="lang__sep" aria-hidden="true">/</span>
+          <button type="button" class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Включить тёмную тему" title="Включить тёмную тему">
+          <span class="theme-toggle__icons" aria-hidden="true">
+            <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" focusable="false">
+              <circle cx="12" cy="12" r="4.1"/>
+              <path d="M12 2.2v2.6M12 19.2v2.6M2.2 12h2.6M19.2 12h2.6M5.1 5.1l1.8 1.8M17.1 17.1l1.8 1.8M18.9 5.1l-1.8 1.8M6.9 17.1l-1.8 1.8"/>
+            </svg>
+            <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" focusable="false">
+              <path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8 8.7 8.7 0 1 0 20.2 14.6z"/>
+            </svg>
+          </span>
+        </button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню" data-i18n-aria="a11y.menu">
+          <span class="menu-btn__label" id="menuBtnLabel" data-i18n="nav.menu">Меню</span>
+          <span class="menu-btn__icon" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MOBILE MENU ================= -->
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация" data-i18n-aria="a11y.mobileNav">
+      <a href="#works" style="--i:0"><span class="mobile-menu__num" aria-hidden="true">01</span><span data-i18n="nav.works">Работы</span></a>
+      <a href="#lettering" style="--i:1"><span class="mobile-menu__num" aria-hidden="true">02</span><span data-i18n="nav.lettering">Леттеринг</span></a>
+      <a href="#about" style="--i:2"><span class="mobile-menu__num" aria-hidden="true">03</span><span data-i18n="nav.about">Обо мне</span></a>
+      <a href="#contact" style="--i:3"><span class="mobile-menu__num" aria-hidden="true">04</span><span data-i18n="nav.contact">Контакты</span></a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a href="https://t.me/atomicvis" data-contact="telegram" data-contact-value="telegram">@atomicvis</a>
+      <a href="mailto:atomc6666@gmail.com" data-contact="email" data-contact-value="email">atomc6666@gmail.com</a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top" aria-label="Atomic Vision — портфолио" data-i18n-aria="a11y.hero">
+      <!-- живой фон: дрейфующие пятна света и гигантские орбиты атома с электронами -->
+      <div class="hero__bg" aria-hidden="true">
+        <span class="hero__orb hero__orb--a"></span>
+        <span class="hero__orb hero__orb--b"></span>
+        <svg class="hero__orbits" viewBox="0 0 1200 600" focusable="false">
+          <g class="hero__orbit-rings">
+            <ellipse cx="600" cy="300" rx="560" ry="190"/>
+            <ellipse cx="600" cy="300" rx="560" ry="190" transform="rotate(60 600 300)"/>
+            <ellipse cx="600" cy="300" rx="560" ry="190" transform="rotate(-60 600 300)"/>
+          </g>
+          <circle class="hero__electron" r="9">
+            <animateMotion dur="17s" begin="-3s" repeatCount="indefinite" path="M 40 300 A 560 190 0 1 1 1160 300 A 560 190 0 1 1 40 300 Z"/>
+          </circle>
+          <circle class="hero__electron" r="9">
+            <animateMotion dur="23s" begin="-9s" repeatCount="indefinite" path="M 320 785 A 560 190 -60 1 1 880 -185 A 560 190 -60 1 1 320 785 Z"/>
+          </circle>
+          <circle class="hero__electron" r="9">
+            <animateMotion dur="29s" begin="-15s" repeatCount="indefinite" path="M 320 -185 A 560 190 60 1 1 880 785 A 560 190 60 1 1 320 -185 Z"/>
+          </circle>
+        </svg>
+      </div>
+
+      <div class="container hero__inner">
+        <h1 class="hero__title" aria-label="Atomic Vision">
+          <span class="hero__line hero__line--top">
+            <span class="hero__mask"><span class="hero__word">Atomic</span></span>
+            <span class="hero__mark" aria-hidden="true">
+              <span class="hero__mark-bob">
+                <span class="hero__mark-coin">
+                  <img class="hero__mark-face hero__mark-face--back" src="assets/logo-heart.png" width="768" height="694" alt="">
+                  <img class="hero__mark-face hero__mark-face--mid" src="assets/logo-heart.png" width="768" height="694" alt="">
+                  <img class="hero__mark-face hero__mark-face--front" src="assets/logo-heart.png" width="768" height="694" alt="">
+                </span>
+              </span>
+            </span>
+          </span>
+          <span class="hero__line hero__line--right">
+            <span class="hero__mask"><span class="hero__word hero__word--2">Vision</span></span>
+          </span>
+        </h1>
+        <a class="hero__cue" href="#approach">
+          <span class="hero__cue-line" aria-hidden="true"></span>
+          <span data-i18n="hero.cue">Листайте вниз</span>
+        </a>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track" id="tickerTrack"></div>
+      </div>
+    </section>
+
+    <!-- ================= 01 APPROACH ================= -->
+    <section class="manifesto" id="approach" aria-labelledby="approach-title">
+      <div class="container">
+        <p class="kicker reveal" data-i18n="approach.kicker">01 — Подход</p>
+        <h2 class="manifesto__title" id="approach-title">
+          <span class="manifesto__line reveal" data-i18n="approach.line1">Для меня дизайн&nbsp;—</span>
+          <span class="manifesto__line manifesto__line--outline reveal" data-i18n="approach.line2">это больше, чем просто картинка.</span>
+        </h2>
+        <div class="manifesto__row reveal">
+          <span class="manifesto__badge" aria-hidden="true"><img src="assets/logo-heart.png" width="768" height="694" alt="" loading="lazy"></span>
+          <p class="manifesto__text" data-i18n="approach.text">Мне нравится работать с типографикой, фотографиями, цветами и разными формами. Я пробую разные сочетания, ищу интересные решения и стараюсь сделать каждую работу особенной. Главное для меня — чтобы в дизайне была своя идея и характер.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 02 SELECTED WORKS ================= -->
+    <section class="works section" id="works" aria-labelledby="works-title">
+      <div class="container">
+        <header class="works__head">
+          <div class="works__top reveal">
+            <p class="kicker" data-i18n="works.kicker">02 — Избранные работы</p>
+            <p class="section-note" data-i18n="works.note">53 постера · 2025—2026 · самостоятельные проекты</p>
+          </div>
+          <h2 class="sr-only" id="works-title" data-i18n="works.title">Направления</h2>
+          <ul class="disciplines" role="list" aria-labelledby="works-title">
+            <li class="discipline reveal" data-dir="graphic">
+              <button class="discipline__btn" type="button" id="dir-btn-graphic" aria-expanded="false" aria-controls="dir-panel-graphic">
+                <span class="discipline__num mono" aria-hidden="true">01</span>
+                <span class="discipline__name">Graphic Design</span>
+                <span class="discipline__desc" data-i18n="works.d1.desc">Постеры, коллажи, типографика</span>
+                <span class="discipline__side">
+                  <span class="discipline__count mono" data-dir-count="graphic">18 постеров</span>
+                  <span class="discipline__plus" aria-hidden="true"></span>
+                </span>
+              </button>
+              <div class="discipline__panel" id="dir-panel-graphic" role="region" aria-labelledby="dir-btn-graphic" aria-hidden="true" inert>
+                <div class="discipline__panel-inner">
+                  <div class="discipline__panel-body">
+                    <div class="works-grid works-grid--panel" data-dir-grid="graphic"></div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="discipline reveal" data-dir="photo">
+              <button class="discipline__btn" type="button" id="dir-btn-photo" aria-expanded="false" aria-controls="dir-panel-photo">
+                <span class="discipline__num mono" aria-hidden="true">02</span>
+                <span class="discipline__name">Photo Experiments</span>
+                <span class="discipline__desc" data-i18n="works.d2.desc">Обработка фотографий, цвет, атмосфера</span>
+                <span class="discipline__side">
+                  <span class="discipline__count mono" data-dir-count="photo">13 постеров</span>
+                  <span class="discipline__plus" aria-hidden="true"></span>
+                </span>
+              </button>
+              <div class="discipline__panel" id="dir-panel-photo" role="region" aria-labelledby="dir-btn-photo" aria-hidden="true" inert>
+                <div class="discipline__panel-inner">
+                  <div class="discipline__panel-body">
+                    <div class="works-grid works-grid--panel" data-dir-grid="photo"></div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="discipline reveal" data-dir="type">
+              <button class="discipline__btn" type="button" id="dir-btn-type" aria-expanded="false" aria-controls="dir-panel-type">
+                <span class="discipline__num mono" aria-hidden="true">03</span>
+                <span class="discipline__name">Typography</span>
+                <span class="discipline__desc" data-i18n="works.d3.desc">Эксперименты с буквами и формой</span>
+                <span class="discipline__side">
+                  <span class="discipline__count mono" data-dir-count="type">12 постеров</span>
+                  <span class="discipline__plus" aria-hidden="true"></span>
+                </span>
+              </button>
+              <div class="discipline__panel" id="dir-panel-type" role="region" aria-labelledby="dir-btn-type" aria-hidden="true" inert>
+                <div class="discipline__panel-inner">
+                  <div class="discipline__panel-body">
+                    <div class="works-grid works-grid--panel" data-dir-grid="type"></div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="discipline reveal" data-dir="visual">
+              <button class="discipline__btn" type="button" id="dir-btn-visual" aria-expanded="false" aria-controls="dir-panel-visual">
+                <span class="discipline__num mono" aria-hidden="true">04</span>
+                <span class="discipline__name">Visual Experiments</span>
+                <span class="discipline__desc" data-i18n="works.d4.desc">Коллажи, эффекты, нестандартные решения</span>
+                <span class="discipline__side">
+                  <span class="discipline__count mono" data-dir-count="visual">10 постеров</span>
+                  <span class="discipline__plus" aria-hidden="true"></span>
+                </span>
+              </button>
+              <div class="discipline__panel" id="dir-panel-visual" role="region" aria-labelledby="dir-btn-visual" aria-hidden="true" inert>
+                <div class="discipline__panel-inner">
+                  <div class="discipline__panel-body">
+                    <div class="works-grid works-grid--panel" data-dir-grid="visual"></div>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </header>
+        <noscript>
+          <p class="noscript">Для просмотра галереи работ включите JavaScript. Контакты: <a href="https://t.me/atomicvis">Telegram</a> · <a href="mailto:atomc6666@gmail.com">atomc6666@gmail.com</a></p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- ================= 03 LETTERING (DARK ROOM) ================= -->
+    <section class="lettering" id="lettering" aria-labelledby="lettering-title">
+      <div class="container">
+        <header class="section-head section-head--dark">
+          <div class="section-head__main">
+            <p class="kicker kicker--light reveal" data-i18n="lettering.kicker">03 — Леттеринг</p>
+            <h2 class="section-title section-title--xl reveal" id="lettering-title" data-i18n="lettering.title">Леттеринг</h2>
+          </div>
+          <div class="section-head__aside reveal">
+            <p class="lettering__lead" data-i18n="lettering.lead">Десятки экспериментов с формой, металлом, хромом и цветом — от готики до Y2K.</p>
+            <dl class="lettering__stats">
+              <div class="lettering__stat">
+                <dt data-count="39" data-suffix="+">39+</dt>
+                <dd class="mono" data-i18n="lettering.statA">экспериментов</dd>
+              </div>
+              <div class="lettering__stat">
+                <dt data-count="10" id="letteringSelectedCount">10</dt>
+                <dd class="mono" data-i18n="lettering.statB">избранных</dd>
+              </div>
+            </dl>
+          </div>
+        </header>
+      </div>
+
+      <div class="marquee reveal" id="letteringMarquee" role="region" aria-label="Леттеринг — лента работ" data-i18n-aria="a11y.letteringRegion">
+        <div class="marquee__track" id="marqueeTrack"></div>
+      </div>
+    </section>
+
+    <!-- ================= 04 MOCKUPS ================= -->
+    <section class="mockups section" id="mockups" aria-labelledby="mockups-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-head__main">
+            <p class="kicker reveal" data-i18n="mockups.kicker">04 — Мокапы</p>
+            <h2 class="section-title reveal" id="mockups-title" data-i18n="mockups.title">В реальной жизни</h2>
+          </div>
+          <div class="section-head__aside reveal">
+            <p data-i18n="mockups.intro">Три дизайна джинсовой куртки с принтами Atomic Vision: глитч, граффити и винтажная графика. Смотрим, как работа выглядит на ткани, а не на экране.</p>
+          </div>
+        </header>
+        <div class="mockups-grid" id="mockupsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= 05 ABOUT ================= -->
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div class="about__main">
+          <p class="kicker reveal" data-i18n="about.kicker">05 — Обо мне</p>
+          <h2 class="about__title reveal" id="about-title" data-i18n="about.title">Графический дизайнер. Леттеринг, постеры, обложки.</h2>
+          <div class="about__text reveal">
+            <p data-i18n="about.p1">Я — Максим, графический дизайнер, работающий под именем Atomic Vision. Создаю постеры, кастомный леттеринг и обложки.</p>
+            <p data-i18n="about.p2">Часто нахожу вдохновение в музыке, искусстве и повседневных деталях. Постоянно пробую что-то новое, развиваю собственный стиль и открыт к интересным проектам и сотрудничеству.</p>
+          </div>
+          <img class="about__mark reveal" src="assets/logo-heart.png" width="768" height="694" alt="" loading="lazy">
+        </div>
+
+        <div class="about__side">
+          <dl class="facts reveal">
+            <div class="facts__row">
+              <dt class="mono" data-i18n="about.factLabel1">Локация</dt>
+              <dd data-i18n="about.factValue1">Украина · удалённо</dd>
+            </div>
+            <div class="facts__row">
+              <dt class="mono" data-i18n="about.factLabel2">Опыт</dt>
+              <dd data-i18n="about.factValue2">Самостоятельная практика, 2024—2026</dd>
+            </div>
+            <div class="facts__row">
+              <dt class="mono" data-i18n="about.factLabel3">Инструменты</dt>
+              <dd data-i18n="about.factValue3">Adobe Photoshop · Adobe Illustrator</dd>
+            </div>
+            <div class="facts__row">
+              <dt class="mono" data-i18n="about.factLabel4">Статус</dt>
+              <dd data-i18n="about.factValue4">Открыт к работе</dd>
+            </div>
+          </dl>
+
+          <div class="services reveal">
+            <h3 class="services__title mono" data-i18n="about.servicesTitle">Чем могу помочь</h3>
+            <ol class="services__list">
+              <li data-i18n="about.s1">Постеры и ключевые визуалы</li>
+              <li data-i18n="about.s2">Кастомный леттеринг и логотипы</li>
+              <li data-i18n="about.s3">Обложки для музыки и соцсетей</li>
+              <li data-i18n="about.s4">Серии и кампании</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= 06 CONTACT / FOOTER ================= -->
+  <footer class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <p class="kicker kicker--lime reveal" data-i18n="contact.kicker">06 — Контакты</p>
+      <h2 class="contact__title reveal" id="contact-title" data-i18n="contact.title">Давайте работать вместе.</h2>
+      <p class="contact__sub reveal" data-i18n="contact.sub">Открыт к позиции графического дизайнера, стажировкам и фриланс-задачам. Отвечаю быстро.</p>
+
+      <div class="contact__links reveal">
+        <a class="contact-link" href="https://t.me/atomicvis" data-contact="telegram" target="_blank" rel="noopener">
+          <span class="contact-link__label mono" data-i18n="contact.telegram">Telegram</span>
+          <span class="contact-link__value" data-contact-value="telegram">@atomicvis</span>
+          <span class="contact-link__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="contact-link" href="mailto:atomc6666@gmail.com" data-contact="email">
+          <span class="contact-link__label mono" data-i18n="contact.email">Email</span>
+          <span class="contact-link__value" data-contact-value="email">atomc6666@gmail.com</span>
+          <span class="contact-link__arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="footer">
+        <a class="footer__brand" href="#top" aria-label="Atomic Vision — в начало страницы" data-i18n-aria="a11y.logo">
+          <img src="assets/logo-heart-light.png" width="28" height="25" alt="">
+          <span>ATOMIC VISION</span>
+        </a>
+        <p class="footer__copy mono" data-i18n="footer.rights">© 2026 Atomic Vision</p>
+        <p class="footer__place mono" data-i18n="footer.place">Украина</p>
+        <a class="footer__top mono" href="#top" data-i18n="footer.top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= WORK VIEWER (DIALOG) ================= -->
+  <dialog class="case" id="caseDialog" aria-labelledby="caseTitle">
+    <div class="case__shell">
+      <div class="case__media" id="caseMedia"></div>
+      <aside class="case__side">
+        <button class="case__close" id="caseClose" type="button" aria-label="Закрыть" data-i18n-aria="modal.close">
+          <span class="case__close-text mono" data-i18n="modal.close">Закрыть</span>
+          <span class="case__close-icon" aria-hidden="true"></span>
+        </button>
+        <p class="case__eyebrow mono" id="caseEyebrow"></p>
+        <h2 class="case__title" id="caseTitle"></h2>
+        <p class="case__desc" id="caseDesc"></p>
+        <dl class="case__meta">
+          <div class="case__meta-row">
+            <dt class="mono" data-i18n="modal.role">Тип</dt>
+            <dd id="caseType"></dd>
+          </div>
+          <div class="case__meta-row">
+            <dt class="mono" data-i18n="modal.year">Год</dt>
+            <dd id="caseYear"></dd>
+          </div>
+        </dl>
+        <div class="case__nav">
+          <button class="case__navbtn" id="casePrev" type="button">
+            <span aria-hidden="true">←</span><span class="mono" data-i18n="modal.prev">Предыдущая</span>
+          </button>
+          <span class="case__count mono" id="caseCount"></span>
+          <button class="case__navbtn" id="caseNext" type="button">
+            <span class="mono" data-i18n="modal.next">Следующая</span><span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </aside>
+    </div>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
