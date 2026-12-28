@@ -208,7 +208,7 @@ window.AV_DATA = {
        (соответствует папкам: Graphic Deisgn, Photo Experiments, Typography, Visual Experiments)
      cover — облегчённая версия для сетки/ленты, full — для окна просмотра
      type — подпись типа на русском и английском
-     desc — необязательное описание; у постеров его нет, есть у леттеринга и мокапов
+     desc — необязательное описание; у постеров и мокапов его нет, есть у леттеринга
   */
   works: [
     /* ===== ПОСТЕРЫ: GRAPHIC DESIGN (01–18) ===== */
@@ -644,30 +644,18 @@ window.AV_DATA = {
       id: "denim", cat: "mockup", num: "01", no: "01", year: "2026",
       title: "Atomic Vision — Glitch Denim",
       w: 1100, h: 987,
-      desc: {
-        ru: "Чёрная джинсовая куртка с глитч-принтом: белые и красные полосы, рассыпающиеся в зерно, и маленькая атом-подпись внизу. Проверка, как графика работает на фактуре денима.",
-        en: "A black denim jacket with a glitch print: white and red bars breaking into grain, with a small atom signature below. A test of how graphics work on denim texture."
-      },
       type: { ru: "Мокап · Концепт", en: "Mockup · Concept" }
     },
     {
       id: "denim-morfi", cat: "mockup", num: "02", no: "02", year: "2026",
       title: "Atomic Vision — Morfi Graffiti",
       w: 1100, h: 987,
-      desc: {
-        ru: "Варёная джинсовка в тёплом коричневом оттенке с плотным белым граффити: крупные теги, мелкие повторяющиеся надписи и нарочитая рукотворность. Уличная энергия, перенесённая на ткань.",
-        en: "A washed denim jacket in warm brown tones covered in dense white graffiti: oversized tags, small repeated lettering and a deliberately handmade feel. Street energy transferred onto fabric."
-      },
       type: { ru: "Мокап · Концепт", en: "Mockup · Concept" }
     },
     {
       id: "denim-vintage", cat: "mockup", num: "03", no: "03", year: "2026",
       title: "Atomic Vision — Vintage Gothic",
       w: 1100, h: 987,
-      desc: {
-        ru: "Вываренно-чёрная джинсовка с монохромным готическим коллажем: лицо в ореоле, портал с фигурой в луче, тонкие линии и зерно. Старинная гравюра встречается с цифровой эстетикой.",
-        en: "A washed-black denim jacket with a monochrome gothic collage: a haloed face, a portal with a figure in a beam, fine lines and grain. An old engraving meets digital aesthetics."
-      },
       type: { ru: "Мокап · Концепт", en: "Mockup · Concept" }
     }
   ]
