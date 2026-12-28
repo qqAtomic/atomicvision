@@ -478,25 +478,6 @@ html[data-theme="dark"] .theme-toggle__icon--moon{opacity:0;transform:scale(.35)
 }
 @keyframes fadeUp{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
 
-/* подсказка «листайте вниз» с бегущей точкой */
-.hero__cue{
-  position:absolute;left:var(--pad);bottom:clamp(8px,1.8vh,20px);
-  display:inline-flex;align-items:center;gap:12px;
-  font-family:var(--font-mono);font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--fg-muted);text-decoration:none;
-  transition:color .25s ease;
-}
-.hero__cue:hover,.hero__cue:focus-visible{color:var(--fg);}
-.hero__cue-line{position:relative;display:block;width:46px;height:1px;background:var(--line-strong);overflow:hidden;}
-.hero__cue-line::after{
-  content:"";position:absolute;left:0;top:0;width:16px;height:1px;background:var(--fg);
-  animation:cueDot 2.4s var(--ease) infinite;
-}
-@keyframes cueDot{
-  0%{transform:translateX(-18px);}
-  65%,100%{transform:translateX(48px);}
-}
-
 /* ticker — бегущая лента с анимированными атомами */
 .ticker{
   --atom:clamp(46px,4.9vw,70px);
@@ -1078,11 +1059,9 @@ html[data-theme="dark"] .theme-toggle__icon--moon{opacity:0;transform:scale(.35)
 .footer__brand img{width:auto;height:23px;transition:transform .6s var(--ease);animation:footerMarkSway 6.4s ease-in-out infinite;}
 @keyframes footerMarkSway{0%,100%{rotate:-6deg;}50%{rotate:6deg;}}
 .footer__brand:hover img{transform:rotate(-12deg) scale(1.1);}
-.footer__copy,.footer__place,.footer__top{
+.footer__copy,.footer__place{
   font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted-dark);
 }
-.footer__top{display:inline-block;color:var(--paper);text-decoration:none;transition:color .25s ease, transform .35s var(--ease);}
-.footer__top:hover{color:var(--lime);transform:translateY(-2px);}
 
 /* ============================================================
    WORK VIEWER (dialog)
@@ -1271,7 +1250,6 @@ html[data-theme="dark"] .theme-toggle__icon--moon{opacity:0;transform:scale(.35)
   .brand__name{font-size:11px;letter-spacing:.13em;}
   .site-header__actions{gap:12px;}
 
-  .hero__cue{display:none;}
   .manifesto__title{font-size:clamp(1.7rem,8.1vw,2.5rem);}
   .section-title{font-size:clamp(1.9rem,8.8vw,2.9rem);}
   .section-title--xl{font-size:clamp(2.3rem,11.4vw,4.8rem);}
@@ -1356,7 +1334,6 @@ html[data-theme="dark"] .theme-toggle__icon--moon{opacity:0;transform:scale(.35)
   .hero__orb,.hero__mark::before,.hero__mark-bob,.hero__mark-coin{animation:none;}
   .hero__orbits{display:none;}
   .hero::before{display:none;}
-  .hero__cue-line::after{display:none;}
   .ticker__track{animation:none;}
   .brand.is-flipping .brand__coin{animation:none;}
   .work-card__media{transform:none;will-change:auto;}

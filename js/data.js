@@ -22,7 +22,6 @@ window.AV_DATA = {
       "nav.menu": "Меню",
       "nav.close": "Закрыть",
 
-      "hero.cue": "Листайте вниз",
 
       "approach.kicker": "01 — Подход",
       "approach.line1": "Для меня дизайн\u00A0—",
@@ -78,7 +77,6 @@ window.AV_DATA = {
 
       "footer.rights": "© 2026 Atomic Vision",
       "footer.place": "Украина",
-      "footer.top": "Наверх ↑",
 
       "modal.close": "Закрыть",
       "modal.prev": "Предыдущая",
@@ -115,7 +113,6 @@ window.AV_DATA = {
       "nav.menu": "Menu",
       "nav.close": "Close",
 
-      "hero.cue": "Scroll down",
 
       "approach.kicker": "01 — Approach",
       "approach.line1": "To me, design is",
@@ -171,7 +168,6 @@ window.AV_DATA = {
 
       "footer.rights": "© 2026 Atomic Vision",
       "footer.place": "Ukraine",
-      "footer.top": "Back to top ↑",
 
       "modal.close": "Close",
       "modal.prev": "Previous",
