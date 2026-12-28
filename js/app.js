@@ -456,10 +456,42 @@
   var scrollTicking = false;
   var brandVisible = null;
 
+  /* активный раздел в верхней навигации: подчёркивание следует за прокруткой */
+  var navTargets = $all('.site-nav a[href^="#"]').map(function (a) {
+    return { link: a, el: document.getElementById(a.getAttribute('href').slice(1)) };
+  });
+  var activeNavId = null;
+
+  function updateActiveNav(y) {
+    if (!navTargets.length) return;
+    var probe = y + (window.innerHeight || 0) * 0.35;
+    var active = null;
+    navTargets.forEach(function (item) {
+      if (!item.el) return;
+      var top = item.el.getBoundingClientRect().top + y;
+      if (top <= probe) active = item;
+    });
+    if (y + (window.innerHeight || 0) >= docEl.scrollHeight - 4) {
+      for (var i = navTargets.length - 1; i >= 0; i--) {
+        if (navTargets[i].el) { active = navTargets[i]; break; }
+      }
+    }
+    var id = active ? active.link.getAttribute('href') : null;
+    if (id === activeNavId) return;
+    activeNavId = id;
+    navTargets.forEach(function (item) {
+      var on = item.link.getAttribute('href') === id;
+      item.link.classList.toggle('is-current', on);
+      if (on) item.link.setAttribute('aria-current', 'location');
+      else item.link.removeAttribute('aria-current');
+    });
+  }
+
   function updateScrollState() {
     scrollTicking = false;
     var y = window.pageYOffset || docEl.scrollTop || 0;
 
+    updateActiveNav(y);
     if (header) header.classList.toggle('is-scrolled', y > 14);
 
     // логотип в левом верхнем углу скрыт на первом экране и появляется при прокрутке
@@ -600,6 +632,13 @@
     caseMedia.classList.toggle('case__media--series', images.length > 1);
     caseMedia.scrollTop = 0;
     if (caseSide) caseSide.scrollTop = 0;
+
+    // при перелистывании работы подпись в боковой панели появляется заново
+    if (caseSide && !prefersReducedMotion()) {
+      caseSide.classList.remove('is-swapping');
+      void caseSide.offsetWidth;
+      caseSide.classList.add('is-swapping');
+    }
   }
 
   function listForWork(w) {
