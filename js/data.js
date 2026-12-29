@@ -24,9 +24,10 @@ window.AV_DATA = {
 
 
       "approach.kicker": "01 — Подход",
-      "approach.line1": "Для меня дизайн\u00A0—",
-      "approach.line2": "это больше, чем просто картинка.",
-      "approach.text": "Мне нравится работать с типографикой, фотографиями, цветами и разными формами. Я пробую разные сочетания, ищу интересные решения и стараюсь сделать каждую работу особенной. Главное для меня — чтобы в дизайне была своя идея и характер.",
+      "approach.line1": "Я не ищу правильных форм.",
+      "approach.line2": "Я ищу те, что работают.",
+      "approach.text1": "Мне интересно, как привычные вещи могут приобретать новое значение через визуальную подачу. Я экспериментирую с композицией, типографикой, изображениями и их сочетанием. Иногда начинаю с чёткой идеи, иногда — со случайной находки, которая постепенно превращается во что-то цельное.",
+      "approach.text2": "Для меня важно не просто сделать красиво, а найти собственный способ передать задумку.",
 
       "works.kicker": "02 — Избранные работы",
       "works.title": "Направления",
@@ -115,9 +116,10 @@ window.AV_DATA = {
 
 
       "approach.kicker": "01 — Approach",
-      "approach.line1": "To me, design is",
-      "approach.line2": "more than just a picture.",
-      "approach.text": "I enjoy working with typography, photography, colour and different forms. I try different combinations, look for interesting solutions and aim to make every piece special. What matters most to me is that design has its own idea and character.",
+      "approach.line1": "I’m not looking for the right forms.",
+      "approach.line2": "I’m looking for the ones that work.",
+      "approach.text1": "I’m interested in how familiar things can take on new meaning through visual presentation. I experiment with composition, typography, images and their combination. Sometimes I start with a clear idea, sometimes with a chance find that gradually turns into something whole.",
+      "approach.text2": "For me, it’s important not just to make something beautiful, but to find my own way to convey the idea.",
 
       "works.kicker": "02 — Selected work",
       "works.title": "Directions",
